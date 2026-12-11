@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Fond d'écran du jour (ChatGPT)",
+  "version": "1.0.0",
+  "description": "Quand l'appli « Fond d'écran du jour » le demande, fait dessiner l'image du jour par ChatGPT avec ton compte, dans un onglet visible.",
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:47613/*",
+    "https://chatgpt.com/*",
+    "https://*.oaiusercontent.com/*"
+  ],
+  "background": { "service_worker": "fond.js" },
+  "icons": { "128": "icone128.png" }
+}
